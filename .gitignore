@@ -1,0 +1,14 @@
+.venv/
+python_env/
+__pycache__/
+.streamlit/
+*.csv
+*.xlsx
+!基準工数マスタ.xlsx
+!生産能力マスタ.xlsx
+raw_batch.txt
+launch_fix.bat
+temp_batch.txt
+gen_batch.py
+launch_script.ps1
+/生産計画負荷可視化アプリ起動.bat
